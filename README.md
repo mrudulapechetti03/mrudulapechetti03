@@ -1,10 +1,10 @@
-<h1 align="center">Hi there, I'm Pechetti Mrudula! 👋</h1>
+<h1 align="left">Hi there, I'm Pechetti Mrudula! 👋</h1>
 
 <p align="left">
   <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=25&color=0078D7&lines=College+Student+%F0%9F%8E%93;Python+Developer+%F0%9F%90%8D;GUI+Developer+%F0%9F%96%A5%EF%B8%8F;Web+Developer+%F0%9F%8C%90;Data+Science+Enthusiast+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
-<p align="center">
+<p align="left">
   <a href="" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
