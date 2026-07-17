@@ -1,7 +1,7 @@
 <h1 align="left">Hi there, I'm Pechetti Mrudula! 👋</h1>
 
 <p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=25&color=0078D7&lines=College+Student+%F0%9F%8E%93;Python+Developer+%F0%9F%90%8D;Web+Developer+%F0%9F%8C%90;ML+Engineering+%F0%9F%93%8A" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=25&color=0078D7&lines=College+Student+%F0%9F%8E%93;Python+Developer+%F0%9F%90%8D;Web+Developer+%F0%9F%8C%90;Machine+Learning+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
 
@@ -11,7 +11,7 @@
 
 - 🎓 College Student passionate about building real-world projects
 - 💻 Love building desktop apps with **Python & Tkinter**
-- 🌱 Currently exploring **Data Science and Web Development**
+- 🌱 Currently exploring **Machine Learning and Web Development**
 - 🤖 Interested in combining **AI with everyday applications**
 - 🤝 Open to collaborating on Python, GUI, and web development projects
 - ⚡ Fun fact: I build apps that can **talk back to you** using pyttsx3!
