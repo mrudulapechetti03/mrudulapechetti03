@@ -4,17 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=25&color=0078D7&lines=College+Student+%F0%9F%8E%93;Python+Developer+%F0%9F%90%8D;GUI+Developer+%F0%9F%96%A5%EF%B8%8F;Web+Developer+%F0%9F%8C%90;Data+Science+Enthusiast+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
-<p align="left">
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/mrudulapechetti03" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
 
 ---
 
